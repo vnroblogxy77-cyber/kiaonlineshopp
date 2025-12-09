@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Buah Online - Segar dan Murah</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .buah-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .buah-item {
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            background: #fff;
+        }
+        .buah-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .buah-item h3 {
+            margin: 10px 0;
+        }
+        .buah-item p {
+            font-size: 14px;
+            color: #666;
+        }
+        .order-btn {
+            background-color: #25D366;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .order-btn:hover {
+            background-color: #128C7E;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #4CAF50;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Toko Buah saskia.</h1>
+        <p>maap pak banyak erornya heheh Pesan sekarang via WhatsApp!</p>
+    </header>
+
+    <div class="container">
+        <h2>Daftar Buah Kami</h2>
+        <div class="buah-grid">
+            <!-- Buah 1: Apel -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=200&h=150&fit=crop" alt="Apel">
+                <h3>Apel</h3>
+                <p>Harga: Rp 10.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Apel%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 2: Pisang -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1571771019784-3ff35f4f4277?w=200&h=150&fit=crop" alt="Pisang">
+                <h3>Pisang</h3>
+                <p>Harga: Rp 8.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Pisang%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 3: Jeruk -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?w=200&h=150&fit=crop" alt="Jeruk">
+                <h3>Jeruk</h3>
+                <p>Harga: Rp 12.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Jeruk%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 4: Mangga -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=200&h=150&fit=crop" alt="Mangga">
+                <h3>Mangga</h3>
+                <p>Harga: Rp 15.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Mangga%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 5: Anggur -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1537640538966-79f36943f303?w=200&h=150&fit=crop" alt="Anggur">
+                <h3>Anggur</h3>
+                <p>Harga: Rp 20.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Anggur%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 6: Stroberi -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=200&h=150&fit=crop" alt="Stroberi">
+                <h3>Stroberi</h3>
+                <p>Harga: Rp 25.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Stroberi%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 7: Kiwi -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1615484477778-ca3b77940c25?w=200&h=150&fit=crop" alt="Kiwi">
+                <h3>Kiwi</h3>
+                <p>Harga: Rp 18.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Kiwi%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 8: Pepaya -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1526318472351-c75fcf070305?w=200&h=150&fit=crop" alt="Pepaya">
+                <h3>Pepaya</h3>
+                <p>Harga: Rp 7.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Pepaya%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 9: Semangka -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=200&h=150&fit=crop" alt="Semangka">
+                <h3>Semangka</h3>
+                <p>Harga: Rp 5.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Semangka%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 10: Nanas -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=200&h=150&fit=crop" alt="Nanas">
+                <h3>Nanas</h3>
+                <p>Harga: Rp 9.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Nanas%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 11: Durian -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1591280065220-2a8e3b73d2ae?w=200&h=150&fit=crop" alt="Durian">
+                <h3>Durian</h3>
+                <p>Harga: Rp 30.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Durian%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 12: Salak -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=200&h=150&fit=crop" alt="Salak">
+                <h3>Salak</h3>
+                <p>Harga: Rp 11.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Salak%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 13: Rambutan -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1591280065220-2a8e3b73d2ae?w=200&h=150&fit=crop" alt="Rambutan"> <!-- Menggunakan gambar durian sebagai placeholder, ganti jika perlu -->
+                <h3>Rambutan</h3>
+                <p>Harga: Rp 14.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Rambutan%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 14: Melon -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1571575173700-afb9492e6a50?w=200&h=150&fit=crop" alt="Melon">
+                <h3>Melon</h3>
+                <p>Harga: Rp 13.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Melon%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+            <!-- Buah 15: Alpukat -->
+            <div class="buah-item">
+                <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=200&h=150&fit=crop" alt="Alpukat">
+                <h3>Alpukat</h3>
+                <p>Harga: Rp 16.000/kg</p>
+                <a href="https://wa.me/6283174152727?text=Halo,%20saya%20ingin%20memesan%20Alpukat%20dari%20toko%20buah%20online" class="order-btn">Pesan via WA</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Toko Buah saskia. Hubungi kami untuk pertanyaan.</p>
+    </footer>
+</body>
+</html>
